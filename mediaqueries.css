@@ -1,0 +1,168 @@
+@media screen and (max-width: 1400px) {
+    #profile {
+        height: 83vh;
+        margin-bottom: 6rem; 
+    }
+    .about-containers {
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    #desktop-nav {
+        display: none;
+    }
+    #hamburger-nav {
+        display: flex;
+    }
+    #skills, 
+    .skills-details-container {
+        margin-top: 2rem;
+    }
+    #profile,
+    .section-container {
+        display: block;
+    }
+    .arrow {
+        display: none;
+    }
+    section,
+    .section-container {
+        height: fit-content;
+    }
+    section {
+        margin: 0.5%;
+    }
+    .section__pic-container {
+        width: 275px;
+        height: 275px;
+        margin: 0 auto 2rem;
+    }
+    .about-containers {
+        margin-top: 0;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    #contact, 
+    footer {
+        height: 40vh;
+    }
+    #socials-container, 
+    .socials-container {
+        margin-top: 1.5rem;
+        margin-bottom: 3.5rem; 
+    }    
+    #profile {
+        height: auto;
+        margin-bottom: 0;
+        padding-top: 0rem;
+        padding-bottom: 2rem;
+
+    }
+    article {
+        font-size: 1rem;
+    }
+    footer nav {
+        height: fit-content;
+        margin-bottom: 2rem;
+    }
+    .about-containers, 
+    .contact-info-upper-container, 
+    .btn-container {
+        flex-wrap: wrap;
+    }
+    .contact-info-container {
+        margin: 0;
+    }
+    .contact-info-container p,
+    .nav-links li a {
+        font-size: 1rem;
+    }
+    .experience-sub-title {
+        font-size: 1.25rem;
+    }
+    .logo {
+        font-size: 1.5rem;
+    }
+    .nav-links {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    .section__pic-container {
+        width: auto;
+        height: 46vh;
+        justify-content: center;
+    }
+    .section__text__p2 {
+        font-size: 1.25rem;
+    }
+    .title {
+        font-size: 2rem;
+    }
+    .text-container {
+        text-align: justify;
+        padding: 0 1.5rem;
+        margin-top: rem;
+        text-align: center;
+        line-height: 1.6;
+        font-size: 0.95rem;
+        color: rgb(85, 85, 85)
+    }
+    footer {
+        height: auto !important;          /* Overrides any rigid vh height from desktop */
+        padding: 3rem 0 2rem 0 !important; /* Adds a comfortable 3rem gap at the top so the box doesn't crash into links */
+    }
+
+    /* 🎯 2. Compact the link menu spacing and switch to a cleaner row/column layout */
+    footer .nav-links-container,
+    footer nav {
+        margin-bottom: 1.5rem !important; /* Pulls the links up closer to the contact box wrapper */
+    }
+
+    footer .nav-links {
+        flex-direction: row !important;   /* Switches links from a massive vertical stack back to horizontal rows */
+        flex-wrap: wrap !important;       /* Safely allows links to split into two tidy mini-rows if the screen gets super thin */
+        justify-content: center !important;
+        gap: 1.2rem !important;           /* Replaces the giant gaps with a tight, professional spacing layout */
+        padding: 0 1rem !important;
+    }
+
+    /* 🎯 3. Shrink link sizes slightly so they sit beautifully across mobile display rows */
+    footer .nav-links a {
+        font-size: 1rem !important;
+    }
+    
+    /* 🎯 4. Keep copyright info tidy at the absolute bottom */
+    footer p {
+        margin-top: 1rem !important;
+        font-size: 0.8rem !important;
+    }
+    .about-pic, 
+    img.about-pic {
+        display: block !important;
+        margin-top: 2rem !important;    /* 🚀 This creates the gap between the text and your picture */
+        margin-bottom: 0.5rem !important; /* Keeps a balanced gap above the Education card */
+        margin-left: auto !important;   /* Keeps the image centered */
+        margin-right: auto !important;
+    }
+    .details-container,
+    .about-details-container .details-container {
+        width: 85% !important;        /* Scales the card to take up a safe, responsive width percentage */
+        max-width: 320px !important;  /* Limits the max width so it fits perfectly on thin devices */
+        margin: 0.5rem auto !important; /* Centers the box perfectly with clean vertical gaps */
+        padding: 1.5rem !important;   /* Creates equal breathing room around the icons and text inside */
+        box-sizing: border-box !important; /* Forces the browser to calculate padding inside the width, not outside */
+    }
+
+    /* 🎯 2. Ensure text content inside scales gracefully down on smaller screens */
+    .details-container p,
+    .details-container h3 {
+        font-size: 0.9rem !important; /* Slightly shrinks text size so the degree text wraps neatly */
+        text-align: center !important;
+        max-width: 100% !important;
+    }
+    
+}    
